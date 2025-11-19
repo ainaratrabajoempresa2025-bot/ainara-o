@@ -1,0 +1,9 @@
+{
+  "name": "Copy of Copy of KumaDreams",
+  "description": "Una tienda kawaii de productos artesanales, regalos personalizados y talleres creativos.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
